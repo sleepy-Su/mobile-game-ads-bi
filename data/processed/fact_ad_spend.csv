@@ -1,0 +1,61 @@
+﻿campaign_id,campaign_name,ad_platform,spend_date,ad_spend_amount,spend_currency_assumed,geo_location,device_platform
+CAMPIOS001,Summer Splash Discount,facebook_ads,2024-08-01,500.0,USD,US,ios
+CAMPAND001,Summer Splash Discount,facebook_ads,2024-08-01,500.0,USD,US,android
+CAMPIOS002,Summer Gaming Festival,google_ads,2024-08-02,300.0,USD,US,ios
+CAMPAND002,Summer Gaming Festival,google_ads,2024-08-02,300.0,USD,US,android
+CAMPIOS003,Epic Game Launch 2025,tiktok_ads,2024-08-03,200.0,USD,US,ios
+CAMPAND003,Epic Game Launch 2025,tiktok_ads,2024-08-03,200.0,USD,US,android
+CAMPIOS004,Battle Royale Premiere,facebook_ads,2024-08-04,500.0,USD,US,ios
+CAMPAND004,Battle Royale Premiere,facebook_ads,2024-08-04,500.0,USD,US,android
+CAMPIOS005,Version 2.0 Update Push,google_ads,2024-08-05,300.0,USD,US,ios
+CAMPAND005,Version 2.0 Update Push,google_ads,2024-08-05,300.0,USD,US,android
+CAMPIOS006,New Maps Release Drive,tiktok_ads,2024-08-06,200.0,USD,US,ios
+CAMPAND006,New Maps Release Drive,tiktok_ads,2024-08-06,200.0,USD,US,android
+CAMPIOS007,Dragon's Lair Expansion Campaign,facebook_ads,2024-08-07,500.0,USD,US,ios
+CAMPAND007,Dragon's Lair Expansion Campaign,facebook_ads,2024-08-07,500.0,USD,US,android
+CAMPIOS008,Multiplayer Mode Awareness,google_ads,2024-08-08,300.0,USD,US,ios
+CAMPAND008,Multiplayer Mode Awareness,google_ads,2024-08-08,300.0,USD,US,android
+CAMPIOS009,Daily Login Reward Boost,facebook_ads,2024-08-09,200.0,USD,US,ios
+CAMPAND009,Daily Login Reward Boost,facebook_ads,2024-08-09,200.0,USD,US,android
+CAMPIOS010,Invite Friends Challenge,google_ads,2024-08-10,500.0,USD,US,ios
+CAMPAND010,Invite Friends Challenge,google_ads,2024-08-10,500.0,USD,US,android
+CAMPIOS011,XP Week Promotion,tiktok_ads,2024-08-11,300.0,USD,US,ios
+CAMPAND011,XP Week Promotion,tiktok_ads,2024-08-11,300.0,USD,US,android
+CAMPIOS012,Weekend Double Coins,facebook_ads,2024-08-12,200.0,USD,US,ios
+CAMPAND012,Weekend Double Coins,facebook_ads,2024-08-12,200.0,USD,US,android
+CAMPIOS013,Beginner's Welcome Drive,google_ads,2024-08-13,500.0,USD,US,ios
+CAMPAND013,Beginner's Welcome Drive,google_ads,2024-08-13,500.0,USD,US,android
+CAMPIOS014,Pro Players Tournament Awareness,tiktok_ads,2024-08-14,300.0,USD,US,ios
+CAMPAND014,Pro Players Tournament Awareness,tiktok_ads,2024-08-14,300.0,USD,US,android
+CAMPIOS015,Retro Gamers Reconnect,facebook_ads,2024-08-15,200.0,USD,US,ios
+CAMPAND015,Retro Gamers Reconnect,facebook_ads,2024-08-15,200.0,USD,US,android
+CAMPIOS016,Casual Gaming Promo,facebook_ads,2024-08-16,500.0,USD,US,ios
+CAMPAND016,Casual Gaming Promo,facebook_ads,2024-08-16,500.0,USD,US,android
+CAMPIOS017,iOS Exclusive Launch Promo,google_ads,2024-08-17,300.0,USD,US,ios
+CAMPAND017,iOS Exclusive Launch Promo,google_ads,2024-08-17,300.0,USD,US,android
+CAMPIOS018,Steam Sale Promo,tiktok_ads,2024-08-18,200.0,USD,US,ios
+CAMPAND018,Steam Sale Promo,tiktok_ads,2024-08-18,200.0,USD,US,android
+CAMPIOS019,Summer Deals,facebook_ads,2024-08-19,500.0,USD,US,ios
+CAMPAND019,Summer Deals,facebook_ads,2024-08-19,500.0,USD,US,android
+CAMPIOS020,PvP Mode Awareness Campaign,google_ads,2024-08-20,300.0,USD,US,ios
+CAMPAND020,PvP Mode Awareness Campaign,google_ads,2024-08-20,300.0,USD,US,android
+CAMPIOS021,Explore the Open World Drive,tiktok_ads,2024-08-21,200.0,USD,US,ios
+CAMPAND021,Explore the Open World Drive,tiktok_ads,2024-08-21,200.0,USD,US,android
+CAMPIOS022,New Character Unlock Promo,facebook_ads,2024-08-22,500.0,USD,US,ios
+CAMPAND022,New Character Unlock Promo,facebook_ads,2024-08-22,500.0,USD,US,android
+CAMPIOS023,Weapon Pack Sale,google_ads,2024-08-23,300.0,USD,US,ios
+CAMPAND023,Weapon Pack Sale,google_ads,2024-08-23,300.0,USD,US,android
+CAMPIOS024,First-Time Player Rewards,facebook_ads,2024-08-24,200.0,USD,US,ios
+CAMPAND024,First-Time Player Rewards,facebook_ads,2024-08-24,200.0,USD,US,android
+CAMPIOS025,Zero Cost Install Promo,google_ads,2024-08-25,500.0,USD,US,ios
+CAMPAND025,Zero Cost Install Promo,google_ads,2024-08-25,500.0,USD,US,android
+CAMPIOS026,Level Up and Win Campaign,tiktok_ads,2024-08-26,300.0,USD,US,ios
+CAMPAND026,Level Up and Win Campaign,tiktok_ads,2024-08-26,300.0,USD,US,android
+CAMPIOS027,Try and Buy Early Access,facebook_ads,2024-08-27,200.0,USD,US,ios
+CAMPAND027,Try and Buy Early Access,facebook_ads,2024-08-27,200.0,USD,US,android
+CAMPIOS028,Summer Discount,google_ads,2024-08-28,500.0,USD,US,ios
+CAMPAND028,Summer Discount,google_ads,2024-08-28,500.0,USD,US,android
+CAMPIOS029,Invite Friends Challenge,tiktok_ads,2024-08-29,300.0,USD,US,ios
+CAMPAND029,Invite Friends Challenge,tiktok_ads,2024-08-29,300.0,USD,US,android
+CAMPIOS030,Beginner's Welcome Drive,facebook_ads,2024-08-30,200.0,USD,US,ios
+CAMPAND030,Beginner's Welcome Drive,facebook_ads,2024-08-30,200.0,USD,US,android

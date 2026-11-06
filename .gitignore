@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated local database
+data/bi_project.db
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db
